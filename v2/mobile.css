@@ -1,0 +1,144 @@
+.mobile-art,.fanbacks{display:none}
+@media(max-width:850px){
+ body{background:#1b0e08}
+ main{isolation:isolate;position:relative;max-width:560px;height:100dvh;min-height:610px;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);grid-template-rows:6.3% 10.4% 4.8% 40% 6% 22% 10.5%;font-family:"Songti SC","Noto Serif CJK SC",serif;box-shadow:0 0 48px black}
+ .mobile-art{display:block;position:absolute;pointer-events:none;overflow:hidden}
+ .tabletop{width:100%;height:100%;inset:0;z-index:-2;filter:brightness(.62) saturate(1.18)}
+ main:before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(#130804b0,transparent 24%,transparent 69%,#17060040 86%,#160704b0),radial-gradient(ellipse,transparent 56%,#1d090759)}
+ h1{padding-left:3vw;color:#ffdc97;font-size:clamp(16px,4.7vw,24px);letter-spacing:.04em}
+ h1:before{box-shadow:0 2px 4px black;margin-right:6px}
+ nav{margin-right:3vw}
+ nav button,summary{font-weight:bold;background:#27150dc7;border:1px solid #ae8450;color:#ffe3ad;border-radius:5px;font-size:clamp(12px,3.2vw,16px);padding:6px 9px;box-shadow:0 2px 4px #180b07}
+ .rivals{padding:0 3%;gap:3%;justify-content:space-around}
+ .rival,.self{gap:6px;background:linear-gradient(110deg,#291407ef,#24140bbd);border:1px solid #a97b43;border-radius:50px 7px 7px 50px;box-shadow:0 4px 6px #1a0d09a0,inset 0 0 0 2px #190b06;justify-content:flex-start;position:relative;padding:7px 3px;max-width:none}
+ .rival strong,.self strong{font-size:clamp(14px,3.65vw,19px);font-weight:800;text-shadow:0 2px 2px #000;color:#ffefcc}
+ .rival small,.self small{font:600 clamp(11px,3vw,15px) system-ui}
+ .rival .portrait,.self .portrait{width:min(11vw,6.1dvh);border:3px double #ffda84;font-size:clamp(18px,5.5vw,27px);box-shadow:0 0 0 2px #351f12,0 0 0 3px #b99258,0 4px 9px #0d0704}
+ section.active{border-color:#ffd883;box-shadow:0 0 9px #ffae2688,inset 0 -3px #ad5427}
+ .bag{margin-top:4px;gap:3px}
+ .rival .badge,.self .badge{width:clamp(17px,4.7vw,24px);border:1px solid #ffda83}
+ .bag .badge:empty{filter:grayscale(.8);opacity:.52;box-shadow:inset 0 0 12px #100600}
+ .fanbacks{display:flex;margin-left:auto;padding-right:3%;align-items:center}
+ .fanbacks span{display:block;width:min(4.8vw,2.9dvh);aspect-ratio:.65;background:url(art/card.webp) center/cover;border:1px solid #d1aa70;border-radius:2px;box-shadow:-1px 1px 3px #160900;transform:rotate(calc(var(--n)*7deg - 8deg));margin-left:-2.8vw}
+ .rivals:has(#p3){gap:1.6%;padding:0 1.5%}
+ .rivals:has(#p3) .fanbacks{display:none}
+ .rivals:has(#p3) .portrait{width:7.3vw;font-size:16px}
+ .rivals:has(#p3) .badge{width:min(4.4vw,22px)}
+ .rivals:has(#p3) strong{font-size:clamp(12px,3.3vw,17px)}
+ .rivals:has(#p3) section{gap:4px;padding-left:1px}
+ .turn{position:relative;top:50%;z-index:3;background:linear-gradient(#cb6341,#802918 49%,#54120b);border:3px double #efc47b;box-shadow:0 2px 5px #1c0a03,inset 0 0 0 2px #5c2114;border-radius:6px;color:#ffedc7;text-shadow:0 2px 2px #240700;font:bold clamp(12px,3.4vw,17px) system-ui;letter-spacing:.03em;padding:4px 12px;min-width:39%;text-align:center}
+ details:not([open]),aside{align-self:center;transform:translateY(-10%)}
+ details:not([open]){margin-left:4%}
+ summary{border:0;box-shadow:none;background:none;padding:4px;font-size:12px}
+ aside{margin-right:6%;gap:8px}
+ aside button:after{font:600 12px system-ui;color:#ffdf9b}
+ #deck:before{content:'';display:inline-block;width:12px;height:18px;vertical-align:middle;background:url(art/card.webp) center/cover;rotate:-12deg;box-shadow:1px 1px #d5b271;margin-right:4px}
+ article{isolation:isolate;width:100%;background:#382115;border:none;outline:none;border-radius:3px;box-shadow:0 8px 12px #130500b5;grid-template:1fr 1fr/1fr 1fr;padding:8% 13% 7%;gap:6% 12%;--unit:clamp(13px,3.7vw,18px)}
+ .boardwood{inset:0;width:100%;height:100%;z-index:-2;filter:brightness(.87)}
+ article:before{content:"";position:absolute;inset:0;box-shadow:inset 0 0 55px 18px #1e0c03;z-index:-1}
+ .rim{z-index:1}
+ .rim.top{top:0;width:100%;height:8%}
+ .rim.bottom{bottom:0;width:100%;height:9.1%}
+ .rim.left,.rim.right{top:7.9%;height:83.1%;width:10.72%}
+ .rim.left{left:0}.rim.right{right:0}
+ .zone,.zone.paved{width:100%;height:100%;margin:0;align-self:center;justify-self:center;border:1px dashed #ca9e63;border-radius:7px;background:#2e1e14;box-shadow:inset 0 0 0 3px #38271c,0 3px 7px #1609029e;overflow:visible}
+ .zone:not(.paved) .land{left:0;width:100%;text-align:center;top:34%;font:600 1.02em "Songti SC",serif;letter-spacing:.05em;color:#eed3a3}
+ .zone:not(.paved) .tag{top:64%;left:50%;translate:-50% 0;white-space:nowrap}
+ .zone.paved{border:3px double #e6b965;box-shadow:0 0 0 2px #361809,0 3px 8px 2px #180803cf}
+ .zone.paved .placed-card{position:absolute;inset:0;max-width:100%;height:100%;width:100%;object-fit:cover;object-position:center 31%;border-radius:5px;filter:none}
+ .zone.paved .land{left:0;right:0;top:auto;bottom:0;transform:none;text-align:center;font-size:1.04em;padding:3px 0;background:linear-gradient(#54301c,#27120d);border-top:1px solid #d6a95a;border-radius:0 0 4px 4px;text-shadow:0 1px 2px #000}
+ .zone .treasure{top:0;left:50%;translate:-50%;font-size:clamp(11px,2.95vw,15px);white-space:nowrap;gap:2px;padding:1px 5px 1px 0;background:#24130df7;border:1px solid #d2a859}
+ .zone.paved .tag,.zone .lock{top:54%;left:50%;translate:-50%;right:auto;white-space:nowrap}
+ .zone .lock{top:25%;background:#8d2516}
+ .zone.here,.zone.chosen{outline:2px solid #ffe281;box-shadow:0 0 16px 3px #ff981c}
+ .zone .pieces{bottom:8%;left:-12%;flex-direction:column;gap:0;max-height:90%}
+ .z1 .pieces,.z2 .pieces{right:-12%;left:auto}
+ .zone .pieces i{width:min(6.2vw,3.5dvh);flex-shrink:0;border-width:1.5px}
+ .compass,.compass:has(.pieces:empty){width:min(16.5vw,8.8dvh);border:4px double #dca961;background-color:#361909;z-index:2}
+ .compass .pieces{gap:1px;max-width:48px}
+ .compass i{width:min(5.4vw,2.55dvh)}
+ .hint{font:600 clamp(13px,3.55vw,18px) system-ui;color:#ffdf9f;text-shadow:0 1px 2px #100;z-index:4}
+ .hint button{background:#2b180d;border-color:#b78d54;color:#ffe1a0;font-weight:bold}
+ .hint .gold{background:#ffd28a;color:#351600}
+ .hint:has(.sequence){background:transparent}
+ .hand{padding:12px 3vw 5px;gap:0;isolation:isolate;scrollbar-width:none;touch-action:pan-x;align-items:center}
+ .hand button{rotate:var(--tilt)!important;translate:0 var(--lift);transform-origin:center 92%;box-shadow:none;margin:0 -1vw}
+ .hand .face{width:min(24vw,11.7dvh,134px);border:3px double #ffe0a0;border-radius:7px;box-shadow:0 3px 0 #44220e,0 5px 8px #0d0505;background-size:130%;background-position:center 30%}
+ .hand .face:not(.printed):before{background:linear-gradient(#1007,transparent 27%,transparent 55%,#27120a 82%)}
+ .hand .face b{background:linear-gradient(#6b361c,#32160c);border-top:1px solid #daa456;color:#fff4d4;font:800 clamp(13px,3.7vw,18px) "Songti SC",serif;text-shadow:0 2px 2px black;padding:5px 0}
+ .hand .face small{background:#742217;border:1px solid #edb965;color:#ffedcd;font:bold 11px system-ui}
+ .hand button.invalid:not(.selected){filter:saturate(.65) brightness(.86)}
+ .hand button.invalid:after{top:54%;right:4px;border-radius:3px;background:#27170de8;font-size:11px}
+ .hand button.selected{translate:0 -9px;rotate:0deg!important;z-index:3}
+ .hand button.selected .face{outline:2px solid #ffdf82;box-shadow:0 0 15px 5px #ff981bbf}
+ .hand:has(button:nth-child(5)) button{margin:0 2px}
+ .self{width:92%;padding:4px 2px;justify-self:end}
+ .self .badge{width:min(5.65vw,28px)}
+ footer{width:89%;position:relative;filter:drop-shadow(0 3px 4px #1b0803)}
+ footer button,footer button.gold{min-width:0;width:100%;height:clamp(43px,7dvh,68px);color:#ffe3a7;background:linear-gradient(#d75524,#98270e 45%,#641205 76%,#b74915);border:4px double #ffdc7a;box-shadow:inset 0 0 0 3px #651a08,inset 0 0 12px #ffbb39,0 0 12px #ff8e287a;text-shadow:0 2px 0 #3d1005,1px 0 #6d260b;font:900 clamp(16px,5.3vw,26px) "Songti SC",serif;letter-spacing:.04em;padding:0;clip-path:polygon(9% 0,91% 0,100% 50%,91% 100%,9% 100%,0 50%)}
+ footer button:disabled{opacity:1;filter:saturate(.54)}
+ .btn-edge{top:0;bottom:0;height:100%;width:17%;z-index:2}
+ .btn-edge.start{left:0;clip-path:polygon(62% 0,100% 0,100% 100%,62% 100%,0 50%)}
+ .btn-edge.end{right:0;clip-path:polygon(0 0,40% 0,100% 50%,40% 100%,0 100%)}
+ footer:has(:disabled){filter:saturate(.6)}
+ .targets{max-height:38dvh}
+ details[open]{z-index:10}
+}
+@media(max-width:360px){
+ .rival .fanbacks{display:none}
+ .self{gap:4px}
+ .self strong,.self small{font-size:12px}
+ .turn{padding:4px 6px}
+ aside{gap:4px}
+}
+@media(max-aspect-ratio:1/2) and (max-width:850px){article{padding-block:10%}}
+@media(min-aspect-ratio:2/3) and (max-width:850px){
+ article{padding:4dvh 18% 4dvh}
+ .zone .treasure{font-size:12px}
+ .rivals{width:95%}
+}
+@media(max-width:850px){
+ .turn{left:auto;top:calc(50% + 4px);min-width:40%;padding:4px 8px;transform:none}
+ .rim.top{clip-path:polygon(0 0,33% 0,33% 61%,67% 61%,67% 0,100% 0,100% 100%,0 100%)}
+ .hand .face:not(.printed){background-size:149% auto;background-position:50% 34%}
+ .hand .face:not(.printed):before{background:linear-gradient(#1005,transparent 23%,transparent 62%,#301708 82%)}
+ .hand .face b{padding:7px 0}
+ .zone.paved .placed-card{object-position:50% 37%}
+ .zone .treasure{z-index:1}
+ .zone.paved .tag{top:56%}
+ .zone.here .tag{display:none}
+ .zone.here .pieces i.p0{outline:2px solid #fff4b8;box-shadow:0 0 10px #fa0}
+ .zone:not(.legal).here{outline-color:#ea9056}
+ .zone.chosen{box-shadow:0 0 16px 4px #ffc752}
+ details:not([open]) summary{border:none;box-shadow:none;background:none}
+ .rivals:has(#p3) .bag{gap:2px}
+ .rivals:has(#p3) .rival small{font-size:11px}
+ .rivals:has(#p3) .rival{min-width:0;flex:1}
+ .compass:has(i){width:min(17vw,9.5dvh)}
+ .hint{padding-inline:4px}
+}
+@media(max-width:850px){
+ .rim{z-index:-1}
+ .zone .pieces{left:-9%}
+ .z1 .pieces,.z2 .pieces{left:auto;right:-9%}
+ .hand button>.printed{background:#1c110b}
+ .hand button>.printed img{border-radius:5px}
+ .hand button.invalid:has(.printed):after{top:45%}
+ .zone.paved.here.legal .tag{display:block}
+ .hand button:focus-visible{outline:2px solid #fff1b2}
+}
+
+/* 顶部金匾和本机座位 */
+header h1{width:min(29vw,34vh,370px);padding:0;line-height:0;filter:drop-shadow(0 3px 2px #150300)}
+header h1:before{content:none}
+header h1 svg{width:100%;display:block}
+header h1 text{font:900 39px "Kaiti SC",KaiTi,"Songti SC",serif;letter-spacing:3px;text-shadow:none;filter:drop-shadow(0 2px 0 #350700)}
+.p0{--color:#df222a}
+section.self.p0{background:linear-gradient(110deg,#9f1118,#59090c 68%,#360808);border:1px solid #fb7962;border-radius:55px 8px 8px 55px}
+.self.p0 strong{color:#fff6df;text-shadow:0 1px 2px #330004}
+.self.p0.active{border-color:#ffce70;box-shadow:0 0 10px #e6342480,inset 0 -3px #bd2326}
+@media(max-width:850px){
+ header h1{grid-column:1/-1;width:min(55vw,calc(100% - 151px),28dvh);margin-left:1.5%}
+ header nav{display:flex;white-space:nowrap;gap:4px}
+ header nav button{padding-inline:clamp(5px,1.8vw,10px)}
+}
