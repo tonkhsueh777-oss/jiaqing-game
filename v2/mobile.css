@@ -19,7 +19,7 @@
  .rival .badge,.self .badge{width:clamp(17px,4.7vw,24px);border:1px solid #ffda83}
  .bag .badge:empty{filter:grayscale(.8);opacity:.52;box-shadow:inset 0 0 12px #100600}
  .fanbacks{display:flex;margin-left:auto;padding-right:3%;align-items:center}
- .fanbacks span{display:block;width:min(4.8vw,2.9dvh);aspect-ratio:.65;background:url(art/card.webp) center/cover;border:1px solid #d1aa70;border-radius:2px;box-shadow:-1px 1px 3px #160900;transform:rotate(calc(var(--n)*7deg - 8deg));margin-left:-2.8vw}
+ .fanbacks span{display:block;width:min(4.8vw,2.9dvh);aspect-ratio:.65;background:var(--back) center/cover;border:1px solid #d1aa70;border-radius:2px;box-shadow:-1px 1px 3px #160900;transform:rotate(calc(var(--n)*7deg - 8deg));margin-left:-2.8vw}
  .rivals:has(#p3){gap:1.6%;padding:0 1.5%}
  .rivals:has(#p3) .fanbacks{display:none}
  .rivals:has(#p3) .portrait{width:7.3vw;font-size:16px}
@@ -32,7 +32,7 @@
  summary{border:0;box-shadow:none;background:none;padding:4px;font-size:12px}
  aside{margin-right:6%;gap:8px}
  aside button:after{font:600 12px system-ui;color:#ffdf9b}
- #deck:before{content:'';display:inline-block;width:12px;height:18px;vertical-align:middle;background:url(art/card.webp) center/cover;rotate:-12deg;box-shadow:1px 1px #d5b271;margin-right:4px}
+ #deck:before{content:'';display:inline-block;width:12px;height:18px;vertical-align:middle;background:var(--back) center/cover;rotate:-12deg;box-shadow:1px 1px #d5b271;margin-right:4px}
  article{isolation:isolate;width:100%;background:#382115;border:none;outline:none;border-radius:3px;box-shadow:0 8px 12px #130500b5;grid-template:1fr 1fr/1fr 1fr;padding:8% 13% 7%;gap:6% 12%;--unit:clamp(13px,3.7vw,18px)}
  .boardwood{inset:0;width:100%;height:100%;z-index:-2;filter:brightness(.87)}
  article:before{content:"";position:absolute;inset:0;box-shadow:inset 0 0 55px 18px #1e0c03;z-index:-1}

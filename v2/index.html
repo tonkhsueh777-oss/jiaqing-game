@@ -1,2 +1,26 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><link rel="icon" href="art/card.webp"><title>嘉庆君游台湾 · 四宝巡游</title><link rel="stylesheet" href="style.css?v=32">
-<link rel="stylesheet" href="mobile.css?v=32"><meta name="theme-color" content="#26150e"><link rel="stylesheet" href="cinema.css?v=32"><body><main></main><dialog></dialog><script src="cards.js?v=32"></script><script src="engine.js?v=32"></script><script src="ai.js?v=32"></script><script src="audio.js?v=32"></script><script src="cinema.js?v=32"></script><script src="ui.js?v=32"></script></body></html>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><link rel="icon" href="data:,"><title>嘉庆君游台湾 · 四宝巡游</title><link rel="stylesheet" href="style.css?v=33">
+<link rel="stylesheet" href="mobile.css?v=33"><meta name="theme-color" content="#26150e"><link rel="stylesheet" href="cinema.css?v=33">
+<style>
+#launch:not([hidden]){position:fixed;inset:0;z-index:200;overflow:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(ellipse at 50% 38%,#672112,#240e09 54%,#100806);color:#ffdf9e;font-family:"Songti SC",serif}
+#launch:before{content:"";position:absolute;inset:14px;pointer-events:none;border:3px double #c5965173}
+#launch .seal{display:grid;place-items:center;width:72px;height:72px;background:#951e13;border:5px double #f6c77d;color:#ffe6aa;font:bold 43px serif;transform:rotate(-7deg);box-shadow:0 0 40px #fb892f47,inset 0 0 14px #390b07}
+#launch h2{font-size:clamp(29px,8.5vw,54px);letter-spacing:.08em;margin:24px 0 8px;color:#ffdf98;text-shadow:0 3px #782106,0 0 20px #ffab4f66}
+#launch .sub{font-size:16px;letter-spacing:.35em;color:#efb96b;margin:0 0 36px}
+#meter{width:min(74vw,340px);background:#210e05;box-shadow:0 0 0 1px #c99852;border:3px solid #240e08;border-radius:12px;overflow:hidden}
+#loaded{width:0;height:8px;background:linear-gradient(90deg,#bd4916,#ffc253,#fff3bb);transition:width .18s}
+#launch .info{display:flex;justify-content:space-between;width:min(74vw,340px);margin:13px 0 22px;font:14px system-ui}
+#launch #enter{min-width:200px;padding:12px 32px;background:linear-gradient(#ffc76a,#e39639);border:3px double #682b09;color:#451705;font:bold 21px serif;box-shadow:0 0 22px #e67c2938}
+#choices button{margin:16px 5px 0;padding:9px 14px}
+#launch .stars{position:absolute;pointer-events:none;width:min(84vw,420px);height:60%;opacity:.62;background:radial-gradient(ellipse,#ffda91 1px,transparent 2px) 0 0/107px 133px,radial-gradient(ellipse,#ffb553 1px,transparent 2px) 0 0/73px 119px;mask-image:linear-gradient(transparent,#000 25%,transparent 80%);animation:drift 9s linear infinite}
+@keyframes drift{to{background-position:0 -133px,0 -119px}}
+@media(prefers-reduced-motion:reduce){#launch .stars{animation:none}}
+@media(max-height:460px){#launch .seal{display:none}#launch .sub{margin-bottom:12px}}
+</style><body>
+<div id="launch">
+ <div class="stars"></div><div class="seal" aria-hidden="true">御</div>
+ <h2>嘉庆君游台湾</h2><div class="sub">◆ 四宝巡游 ◆</div>
+ <div id="meter" role="progressbar" aria-label="准备牌桌" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"><div id="loaded"></div></div>
+ <div class="info"><span id="load-status" aria-live="polite">正在准备巡游…</span><span id="percent">0%</span></div>
+ <button id="enter" hidden>开始巡游</button>
+ <div id="choices" hidden><button id="learn">新手教学</button><button id="four">四人新局</button></div>
+</div><main></main><dialog></dialog><script defer src="cards.js?v=33"></script><script defer src="engine.js?v=33"></script><script defer src="ai.js?v=33"></script><script defer src="audio.js?v=33"></script><script defer src="cinema.js?v=33"></script><script defer src="ui.js?v=33"></script><script defer src="lite.js?v=33"></script><script defer src="launch.js?v=33"></script></body></html>

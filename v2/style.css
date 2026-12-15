@@ -38,7 +38,7 @@ i{background:radial-gradient(at 35% 15%,#ffffff42,transparent 55%),var(--color);
 .chosen{outline:4px solid #fff6ad;filter:brightness(1.35)}
 aside button{padding:0;border:0;background:none;box-shadow:none}
 aside button>div{height:17vh;min-height:98px;aspect-ratio:.665;border:1px dashed #936839;display:grid;place-items:center;margin:0 auto 8px;border-radius:6px}
-#deck div{background:url(art/card.webp) center/cover;box-shadow:2px 2px #986230,4px 4px #231008,6px 6px #926635,8px 8px 16px #000}
+#deck div{background:var(--back) center/cover;box-shadow:2px 2px #986230,4px 4px #231008,6px 6px #926635,8px 8px 16px #000}
 details{grid-area:3/1;position:relative;z-index:4;align-self:end;max-height:49vh;overflow:auto;width:95%;font-size:14px}
 details p{padding:0 10px}
 .hint{grid-area:3/2;text-align:center;position:relative;color:#ffda90}
@@ -90,7 +90,7 @@ details[open]{position:fixed;top:18%;left:2%;width:80vw}
 .hand button{rotate:0deg!important}
 .self{grid-area:7/1;width:100%}.self .badge{width:6vw}footer{grid-area:7/2}footer button{font-size:17px}
 }
-.rival small:before{content:'';display:inline-block;width:14px;height:20px;background:url(art/card.webp) center/cover;vertical-align:middle;margin:0 6px;box-shadow:2px 0 #c89658,4px 0 #56361c}
+.rival small:before{content:'';display:inline-block;width:14px;height:20px;background:var(--back) center/cover;vertical-align:middle;margin:0 6px;box-shadow:2px 0 #c89658,4px 0 #56361c}
 @media(max-width:850px){.rival small:before{display:none}.turn{top:max(19svh,120px)}.rival .badge{width:min(4.5vw,24px)}}
 @media(max-width:365px){.rival .portrait{display:none}.turn{font-size:12px}.treasure{font-size:12px}}
 @media(max-height:700px) and (min-width:851px){.face{width:95px}}
@@ -127,7 +127,7 @@ article{--unit:clamp(14px,1.25vw,21px);gap:10px}
 .flight{position:fixed;left:0;top:0;pointer-events:none;z-index:20;filter:drop-shadow(0 0 10px #ffc164)}
 .flight .badge{width:42px}
 .flight .face,.flight .back{width:78px;aspect-ratio:.69;border-radius:7px}
-.flight .back{background:url(art/card.webp) center/cover}
+.flight .back{background:var(--back) center/cover}
 .toast{top:10%;z-index:10;font-weight:bold;width:max-content;max-width:96vw;animation:notify 1.2s both}
 @keyframes notify{0%{opacity:0;transform:translateY(-12px)}15%,80%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-8px)}}
 @media(max-width:850px){

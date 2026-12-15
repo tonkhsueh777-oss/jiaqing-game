@@ -20,8 +20,7 @@ function show(title,body){
 function closeBox(){modal.close();schedule()}
 modal.oncancel=e=>{e.preventDefault();closeBox()}
 function start(n){
- resetSequence();modal.close();state=game(n);selected=choice=null;render();score.cue("start")
- document.querySelectorAll('.hand button,.rival').forEach((el,i)=>fly($('#deck'),el,i*85))
+ resetSequence();modal.close();readyTable(game(n))
 }
 const lessons=['地牌可铺在任意空格，同名只铺一次。台南府城对应嘉亲王金印，艋舺对应自来火铳，诸罗大营对应尚方宝剑，麻豆古镇对应麻豆文旦柚。','选择巡游牌，金框会标出可走的地区。','从罗盘出发可任选已铺地区，之后每次沿环线走一格，不能斜走。','每张明察取一件。只要还有库存，下回合可留在原地再用明察，取得第二件同种圣物。重复圣物只算一种。封锁期间无法取得。','打出计策时选择亮起的地区或列表中的对手。被恶霸王豹指定时由你选牌交出。','嘉庆令和王德禄令可强制交换圣物。双方各有一件即可，不需要重复。','率先集齐四种圣物者立即获胜。不足三张先补至三张，再摸一张。已有四张就跳过摸牌。每回合必须打出一张。无目标也可弃出。']
 function tutorial(i=0){
@@ -36,7 +35,18 @@ function menu(){show('设置与存档','<p>本机自动保存进度。开新局�
 function face(d){
  if(d.print)return '<div class="face printed"><img src="'+d.art+'" alt="'+d.name+' · 计策牌"></div>'
  return `<div class="face" style="--art:url(${d.art})"><small>${d.type}</small><b>${d.name}</b></div>`}
-function zoom(id,back=false){const d=catalog[id];show(d.name,face(d)+'<p>'+d.desc+'</p>'+(['王牌','计策'].includes(d.type)?button('预览过场','previewScene('+id+')','gold'):'')+button(back?'返回图鉴':'返回牌桌',back?'library()':'closeBox()'))}
+function zoom(id,back=false){const d=catalog[id];show(d.name,face(d)+'<p>'+d.desc+'</p>'+(['王牌','计策'].includes(d.type)?button('预览过场','previewScene('+id+')','gold'):'')+button(back?'返回图鉴':'返回牌桌',back?'library()':'closeBox()'))
+ const faceEl=modal.querySelector('.face')
+ if(online&&faceEl){
+  const large=new Image()
+  large.onload=()=>{
+   if(!faceEl.isConnected)return
+   if(d.print)faceEl.querySelector('img').src=large.src
+   else faceEl.style.setProperty('--art','url("'+large.src+'")')
+  }
+  large.src=originalArt[id]
+ }
+}
 function finishBox(){show(state.players[state.winner].name+'集齐四宝！','<div class="win">'+html(region,i=>badge(i))+'</div><p>巡游结束 · 共 '+state.round+' 轮</p>'+button('查看牌局','closeBox()')+button('再来一局','start(state.players.length)','gold'))}
 // Visible contours in the original card illustrations, in 194 × 300 coordinates.
 const silhouettes={
@@ -55,7 +65,7 @@ function badge(i,n=''){
 }
 // 参考图仅作为木纹和金属框的纹理，牌局内容全部由状态生成。
 function surface(cls,box){
- return '<svg class="mobile-art '+cls+'" aria-hidden="true" viewBox="'+box+'" preserveAspectRatio="none" overflow="hidden"><image href="art/table.jpg" width="756" height="1344"/></svg>'
+ return '<svg class="mobile-art '+cls+'" aria-hidden="true" viewBox="'+box+'" preserveAspectRatio="none" overflow="hidden"><image href="'+artFor(tablePath)+'" width="756" height="1344"/></svg>'
 }
 function player(p,t){
  return `<section id="p${t}" class="p${t} ${t?'rival':'self'} ${state.turn===t?'active':''}">
@@ -264,7 +274,7 @@ function drawStage(){
 }
 function schedule(){
  clearTimeout(timer)
- if(modal.open)return
+ if(modal.open||!$("#launch").hidden)return
  if(busy){if(resume)timer=setTimeout(resume,100);return}
  if(state.winner!=null||state.pending===0)return
  if(state.ending){busy=true;handoff();return}
@@ -319,7 +329,3 @@ function landImpact(zone){
  }
 }
 
-let saved
-try{saved=JSON.parse(localStorage.getItem(key))}catch{}
-if(saved){({state,sound,music=sound,voice=sound,fast}=saved);updateSeats(state);render();if(state.winner!=null)finishBox();else menu()}
-else{start(3);show('初次巡游','<p>集齐四种圣物，赢得本局。</p>'+button('新手教学','tutorial()','gold')+button('跳过教学','closeBox()')+button('四人新局','start(4)'))}
