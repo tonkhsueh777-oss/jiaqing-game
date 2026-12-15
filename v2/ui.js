@@ -132,7 +132,11 @@ function render(){
  <use href="#plaque" transform="translate(10 6) scale(.941 .833)" fill="none" stroke="#edb655" stroke-width="1.2"/>
  <use href="#cloud"/><use href="#cloud" transform="translate(340 0) scale(-1 1)"/>
  <text x="170" y="50" text-anchor="middle" fill="url(#gilt)" stroke="#490d03" stroke-width="3" paint-order="stroke">嘉庆君游台湾</text>
- </svg></h1><div class="turn">第 ${s.round} 轮　◆　${done?'已结束':s.turn?actor(s).name+'回合':'我的回合'}</div><nav>${button('规则','rules()')}${button('设置 / 存档','menu()')}</nav></header>
+ </svg></h1><div class="turn">第 ${s.round} 轮　◆　${done?'已结束':s.turn?actor(s).name+'回合':'我的回合'}</div>
+ <a class="table-promo" href="promo/?v=36">
+ <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M2 6 12 1 22 6 22 18 12 23 2 18ZM2 6 12 11 22 6M12 11V23M7 3.5 17 8.5V13"/></svg>
+ 实体桌游 · 即将发售 <span>查看详情 ›</span></a>
+ <nav>${button('规则','rules()')}${button('设置 / 存档','menu()')}</nav></header>
  <div class="rivals">${html(s.players,(p,t)=>t?player(p,t):'')}</div>
  <article>
  ${surface('boardwood','88 334 76 361')}

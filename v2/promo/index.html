@@ -13,7 +13,7 @@ main{max-width:1440px;margin:auto;overflow:hidden}
 .hero hgroup{align-self:end}
 .brand{font-size:clamp(38px,5.35vw,76px)}
 .flourish{margin-top:14px;font-size:clamp(15px,1.75vw,23px)}
-.hero>img{grid-area:1/2/3/3;width:100%;height:100%;object-fit:cover;object-position:45% center;min-height:460px;mask-image:linear-gradient(90deg,transparent,#000 16%)}
+.hero .fullbox{grid-area:1/2/3/3;display:block;height:100%}.hero .fullbox img{width:100%;height:100%;object-fit:cover;object-position:45% center;min-height:460px;mask-image:linear-gradient(90deg,transparent,#000 16%)}
 .intro{align-self:start;padding-top:32px}
 .intro .read{display:block;width:fit-content;margin:13px auto 0;font-size:14px;letter-spacing:.1em;border-bottom:1px solid #a0b9a3;color:#c7e1cd}.intro p{font-size:16px;letter-spacing:.08em;margin-top:16px;color:#ffe9bc}
 .cta{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:54px;padding:10px 28px;font:800 20px var(--serif);letter-spacing:.05em;color:#48260f;background:linear-gradient(#fff0bc,#f3b863);border:4px double #815222;box-shadow:0 5px 20px #00100c77;clip-path:polygon(10px 0,calc(100% - 10px) 0,100% 10px,100% calc(100% - 10px),calc(100% - 10px) 100%,10px 100%,0 calc(100% - 10px),0 10px)}
@@ -47,7 +47,7 @@ footer p{margin:10px 0 24px}
 .hero hgroup{padding:28px 8px 20px}
 .brand{font-size:11.3vw}
 .flourish{font-size:4.2vw;margin-top:6px}
-.hero>img{height:auto;min-height:0;aspect-ratio:1.09;mask-image:none;border-block:1px solid #c4955a}
+.hero .fullbox{height:auto}.hero .fullbox img{height:auto;min-height:0;aspect-ratio:1.09;mask-image:none;border-block:1px solid #c4955a}
 .intro{padding:22px 0 25px}
 .intro p{font-size:15px;margin-top:11px}
 .spread{display:flex;flex-direction:column;gap:28px}
@@ -65,12 +65,12 @@ footer h2{font-size:28px}
 .book h2{font-size:clamp(28px,3.1vw,48px);color:#fff0cf;margin:12px 0}
 .book .book-note,.book .pages{color:#f9c573;font-size:15px;font-weight:600;letter-spacing:.08em}
 .book p+p{margin-top:17px;line-height:1.9}
-@media(max-width:760px){.book{display:flex;flex-direction:column}.book img{max-height:none}.book>div{padding:28px 6% 36px}.book h2{font-size:8.3vw}.book .book-note,.book .pages{font-size:14px}}
+@media(max-width:760px){.book{display:flex;flex-direction:column}.book a{width:100%}.book img{max-height:none}.book>div{padding:28px 6% 36px}.book h2{font-size:8.3vw}.book .book-note,.book .pages{font-size:14px}}
 </style></head>
 <body><main>
 <header class="hero silk">
 <hgroup><h1 class="brand"><span>嘉庆君游台湾</span><small>桌游</small></h1><div class="flourish">四地巡游　寻宝过招</div></hgroup>
-<img src="box.webp" alt="嘉庆君游台湾实体桌游盒装与说明书" width="1200" height="896" fetchpriority="high">
+<a class="fullbox" href="box.webp" target="_blank" rel="noopener" aria-label="放大查看桌游盒"><img src="box-small.webp" alt="嘉庆君游台湾实体桌游盒装与说明书" width="1200" height="896" fetchpriority="high"></a>
 <div class="intro"><a class="cta" href="../">抢先试玩手机版</a><p>游戏即将发售，敬请期待。</p><a class="read" href="#comic">同名漫画新书　↓</a></div>
 </header>
 <div class="paper">
@@ -78,7 +78,7 @@ footer h2{font-size:28px}
 <div><h2>铺地牌，走新路</h2>
 <p>这一局，先去台南府城，还是直奔麻豆古镇？开局时，桌上只有四个空位。大家轮流铺下地牌，才知道哪两座城镇紧挨着。</p>
 <p>打出「巡游」走到下一站，用「明察」拿走当地圣物。留在原地还能再取一件，但对手一张「宝珠花魁」，就能把你多出来的那件夺走。</p></div>
-<a class="photo" href="board.webp" target="_blank" rel="noopener"><img src="board.webp" alt="展开的实体游戏，青绿色版图、卡牌、棋子与盒装" width="1200" height="896" loading="lazy"><span>放大看实物　↗</span></a>
+<a class="photo" href="board.webp" target="_blank" rel="noopener"><img src="board-small.webp"  alt="展开的实体游戏，青绿色版图、卡牌、棋子与盒装" width="1200" height="896" loading="lazy"><span>放大看实物　↗</span></a>
 </section>
 <section class="treasures"><h2>四地藏四宝</h2><p>每种各拿一件，最先集齐四种圣物的人获胜。</p>
 <div class="items"><figure><div class="relic" style="--icon:url(../lite/07.webp);--pos:51% 20.87378640776699%;--size:206.38297872340425%;--shape:polygon(7.45% 51.06%,29.79% 42.55%,24.47% 39.36%,24.47% 31.91%,32.98% 25.53%,42.55% 23.40%,29.79% 19.15%,38.30% 12.77%,34.04% 7.45%,43.62% 9.57%,50.00% 4.26%,60.64% 7.45%,68.09% 13.83%,69.15% 22.34%,77.66% 25.53%,82.98% 35.11%,77.66% 44.68%,92.55% 51.06%,91.49% 77.66%,54.26% 94.68%,7.45% 78.72%)"></div><figcaption><strong>嘉亲王金印</strong><span>台南府城</span></figcaption></figure>
@@ -87,7 +87,7 @@ footer h2{font-size:28px}
 <figure><div class="relic" style="--icon:url(../lite/10.webp);--pos:50% 24.719101123595507%;--size:159.01639344262296%;--shape:polygon(9.84% 61.48%,11.48% 49.18%,16.39% 37.70%,25.41% 25.41%,30.33% 13.11%,36.89% 5.74%,45.90% 3.28%,54.92% 4.10%,61.48% 8.20%,68.03% 17.21%,71.31% 23.77%,81.15% 36.89%,86.89% 50.00%,89.34% 63.11%,87.70% 72.13%,83.61% 81.15%,77.05% 86.89%,67.21% 91.80%,55.74% 95.08%,43.44% 95.08%,31.15% 92.62%,21.31% 87.70%,14.75% 80.33%,10.66% 72.13%)"></div><figcaption><strong>麻豆文旦柚</strong><span>麻豆古镇</span></figcaption></figure></div></section>
 </div>
 <section class="book" id="comic">
-<img src="comic.webp" width="896" height="1200" loading="lazy" alt="即将发售的《嘉庆君游台湾》漫画书立体封面">
+<a href="comic.webp" target="_blank" rel="noopener" aria-label="放大查看漫画书"><img src="comic-small.webp"  width="896" height="1200" loading="lazy" alt="即将发售的《嘉庆君游台湾》漫画书立体封面"></a>
 <div><p class="book-note">京彩台湾丛书　／　漫画新书</p>
 <h2>翻开《嘉庆君游台湾》</h2>
 <p class="pages">全书约 340 页　·　即将发售</p>
@@ -96,5 +96,5 @@ footer h2{font-size:28px}
 </section>
 <footer class="silk"><h2>来一局，试试你的身手</h2>
 <p>实体桌游即将发售，手机版现已开放试玩。</p>
-<a class="cta" href="../">现在玩一局</a><a class="share" href="play.html">查看扫码海报</a></footer>
+<a class="cta" href="../">现在玩一局</a><a class="share" href="play.html?v=36">查看扫码海报</a></footer>
 </main></body></html>
