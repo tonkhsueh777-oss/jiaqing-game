@@ -1,66 +1,100 @@
 <!doctype html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#190f0c">
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#062928"><link rel="icon" href="data:,">
 <title>嘉庆君游台湾 · 实体桌游即将发售</title>
-<meta name="description" content="铺开地牌，巡游台湾，抢先集齐四种圣物。《嘉庆君游台湾》实体桌游即将发售，敬请期待。">
-<link rel="icon" href="data:,">
+<meta name="description" content="从台南府城到麻豆古镇，和朋友在桌上展开一场寻宝之旅。抢先试玩《嘉庆君游台湾》手机版。">
+<meta property="og:image" content="https://tonkhsueh777-oss.github.io/jiaqing-game/v2/promo/box.webp">
+<link rel="stylesheet" href="silk.css?v=35">
 <style>
-*{box-sizing:border-box}body{margin:0;color:#ffedc7;background:#180e0b;font:17px/1.8 system-ui,sans-serif}
-main{max-width:1060px;margin:auto}header,section{display:grid;grid-template-columns:1fr 1fr;align-items:center}
-header{background:radial-gradient(ellipse at 20% 64%,#80341a,transparent 76%),#250f0b}
-img{display:block;width:100%;height:auto}
-header>div,section>div{padding:clamp(26px,5vw,64px)}
-h1,h2,footer strong{font-family:"Kaiti SC","Songti SC",serif;line-height:1.3;margin:0;text-wrap:balance}
-h1{font-size:clamp(37px,4.5vw,61px);color:#ffda8d;letter-spacing:.04em}
-h2{font-size:clamp(28px,3vw,40px);letter-spacing:.04em}
-p{margin:16px 0 22px;text-wrap:pretty}
-.release{color:#ffda8d;font-weight:700;letter-spacing:.05em}
-a{color:inherit;text-underline-offset:5px}
-.play{background:linear-gradient(#ffe4a9,#efb65e);color:#4c1b0a;font-weight:bold;text-decoration:none;padding:11px 24px;border:3px double #74300e;box-shadow:0 5px 16px #11020055;display:inline-block}
-.play:hover{filter:brightness(1.13)}
-section{background:#f5e5c5;color:#402013}
-section img{height:100%;object-fit:cover}
-section p{margin-bottom:0}
-.board{background:#103735;color:#fff1cf}
-.board h2{color:#ffd699}
-.board img{order:2}
-footer{text-align:center;padding:44px 15px 52px;background:linear-gradient(130deg,#37130d,#711e0e 55%,#38100c);border-top:3px double #dda753}
-footer strong{display:block;font-size:clamp(21px,3.4vw,32px);color:#ffde97;margin-bottom:22px}
-footer a+a{margin-left:20px;font-size:15px}
+main{max-width:1440px;margin:auto;overflow:hidden}
+.hero{display:grid;grid-template-columns:44% 56%;align-items:center;border-bottom:4px double #bd965b}
+.hero hgroup,.intro{text-align:center;grid-column:1;padding-inline:14px}
+.hero hgroup{align-self:end}
+.brand{font-size:clamp(38px,5.35vw,76px)}
+.flourish{margin-top:14px;font-size:clamp(15px,1.75vw,23px)}
+.hero>img{grid-area:1/2/3/3;width:100%;height:100%;object-fit:cover;object-position:45% center;min-height:460px;mask-image:linear-gradient(90deg,transparent,#000 16%)}
+.intro{align-self:start;padding-top:32px}
+.intro .read{display:block;width:fit-content;margin:13px auto 0;font-size:14px;letter-spacing:.1em;border-bottom:1px solid #a0b9a3;color:#c7e1cd}.intro p{font-size:16px;letter-spacing:.08em;margin-top:16px;color:#ffe9bc}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:54px;padding:10px 28px;font:800 20px var(--serif);letter-spacing:.05em;color:#48260f;background:linear-gradient(#fff0bc,#f3b863);border:4px double #815222;box-shadow:0 5px 20px #00100c77;clip-path:polygon(10px 0,calc(100% - 10px) 0,100% 10px,100% calc(100% - 10px),calc(100% - 10px) 100%,10px 100%,0 calc(100% - 10px),0 10px)}
+.cta:hover{filter:brightness(1.1)}
+.cta:after{content:'→';font:24px/1 system-ui}
+.paper{background:radial-gradient(ellipse at 38% 45%,#fff5d9,#efd7ab);color:#352010;padding:clamp(36px,6vw,86px) 6%}
+.spread{display:grid;grid-template-columns:55% 1fr;align-items:center;gap:6%}
+.spread h2,.treasures h2,footer h2{font-size:clamp(26px,3vw,42px)}
+.spread h2:after{content:'';display:block;height:3px;background:#a7351a;width:56px;margin:20px 0}
+.spread p{max-width:26em;font-size:clamp(16px,1.3vw,19px);line-height:1.95}
+.spread p+p{margin-top:12px}
+.photo{background:#402511;position:relative;display:block;box-shadow:0 12px 26px #50240036;outline:1px solid #9c693d;outline-offset:5px}
+.photo span{position:absolute;right:0;bottom:0;background:#102a27e8;color:#ffe6ad;font-size:14px;padding:5px 14px}
+.treasures{text-align:center;margin-top:clamp(40px,6vw,86px);padding-top:clamp(32px,4vw,60px);border-top:3px double #9f712a88}
+.treasures p{margin:12px 0 22px}
+.items{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.items figure{display:grid;justify-items:center;padding:8px 0}
+.items figure+figure{border-left:1px solid #b8875166}
+.items strong,.items span{display:block}
+.items strong{font:800 clamp(18px,2vw,28px)/1.6 var(--serif)}
+.items span{color:#943619;letter-spacing:.12em;font-size:15px}
+.relic{width:clamp(86px,11vw,155px);aspect-ratio:1;filter:drop-shadow(0 8px 5px #62300040);margin-bottom:10px}
+.relic:before{content:"";display:block;width:100%;height:100%;background:var(--icon) var(--pos)/var(--size) auto no-repeat;clip-path:var(--shape)}
+footer{text-align:center;padding:50px 15px 56px;border-top:4px double #e3ba71}
+footer h2{color:#ffe6a8}
+footer p{margin:10px 0 24px}
+.share{display:block;width:fit-content;margin:18px auto 0;border-bottom:1px solid #ddbc85;font-size:16px}
+.share:after{content:'　↗'}
 @media(max-width:760px){
-header,section{display:block}
-header{text-align:center;background:linear-gradient(#150b08,#501709)}
-header>div{padding:22px 22px 34px}
-header .release{margin:0 0 14px}
-h1{font-size:clamp(30px,8vw,42px)}
-p{font-size:16px;line-height:1.75}
-section img{height:auto}
-.board>div,section>div{padding:30px 24px 35px}
+.hero{display:block}
+.hero hgroup{padding:28px 8px 20px}
+.brand{font-size:11.3vw}
+.flourish{font-size:4.2vw;margin-top:6px}
+.hero>img{height:auto;min-height:0;aspect-ratio:1.09;mask-image:none;border-block:1px solid #c4955a}
+.intro{padding:22px 0 25px}
+.intro p{font-size:15px;margin-top:11px}
+.spread{display:flex;flex-direction:column;gap:28px}
+.spread h2:after{margin:14px 0}
+.photo{width:96%}
+.items{grid-template-columns:repeat(2,1fr);gap:20px 0}
+.items figure:nth-child(odd){border:0}
+.items strong{font-size:20px}
+.treasures p{font-size:15px}
+footer h2{font-size:28px}
 }
-</style>
-</head>
+.book{display:grid;grid-template-columns:42% 1fr;align-items:center;background:linear-gradient(120deg,#10151a,#202932);border-top:4px double #c4a470;color:#f4e3c9}
+.book img{width:100%;max-height:590px;object-fit:contain;background:#0e1011}
+.book>div{padding:clamp(30px,5vw,84px)}
+.book h2{font-size:clamp(28px,3.1vw,48px);color:#fff0cf;margin:12px 0}
+.book .book-note,.book .pages{color:#f9c573;font-size:15px;font-weight:600;letter-spacing:.08em}
+.book p+p{margin-top:17px;line-height:1.9}
+@media(max-width:760px){.book{display:flex;flex-direction:column}.book img{max-height:none}.book>div{padding:28px 6% 36px}.book h2{font-size:8.3vw}.book .book-note,.book .pages{font-size:14px}}
+</style></head>
 <body><main>
-<header>
-<img src="cover.webp" width="1038" height="1440" alt="《嘉庆君游台湾》漫画版主题画，嘉庆君手持折扇，众人环绕">
-<div>
-<p class="release">游戏即将发售，敬请期待。</p>
-<h1>嘉庆君游台湾</h1>
-<p>金印就在台南府城，下一步却该往哪走？是赶去麻豆古镇取文旦柚，还是留在原地再拿一件金印，等机会与对手换宝？</p>
-<a class="play" href="../">先玩一局　→</a>
-</div>
+<header class="hero silk">
+<hgroup><h1 class="brand"><span>嘉庆君游台湾</span><small>桌游</small></h1><div class="flourish">四地巡游　寻宝过招</div></hgroup>
+<img src="box.webp" alt="嘉庆君游台湾实体桌游盒装与说明书" width="1200" height="896" fetchpriority="high">
+<div class="intro"><a class="cta" href="../">抢先试玩手机版</a><p>游戏即将发售，敬请期待。</p><a class="read" href="#comic">同名漫画新书　↓</a></div>
 </header>
-<section>
-<img loading="lazy" src="box.webp" width="1200" height="896" alt="实体桌游盒装与说明书">
-<div><h2>把漫画里的寻宝之旅<br>搬上桌</h2>
-<p>打开游戏盒，邀朋友一起出发。手里的地牌决定这局的地图，熟悉的漫画人物也会在关键时刻登场。打出一张「宝珠花魁」，就有机会夺走对手多收的一件圣物。</p></div>
+<div class="paper">
+<section class="spread">
+<div><h2>铺地牌，走新路</h2>
+<p>这一局，先去台南府城，还是直奔麻豆古镇？开局时，桌上只有四个空位。大家轮流铺下地牌，才知道哪两座城镇紧挨着。</p>
+<p>打出「巡游」走到下一站，用「明察」拿走当地圣物。留在原地还能再取一件，但对手一张「宝珠花魁」，就能把你多出来的那件夺走。</p></div>
+<a class="photo" href="board.webp" target="_blank" rel="noopener"><img src="board.webp" alt="展开的实体游戏，青绿色版图、卡牌、棋子与盒装" width="1200" height="896" loading="lazy"><span>放大看实物　↗</span></a>
 </section>
-<section class="board">
-<img loading="lazy" src="board.webp" width="1200" height="896" alt="展开的实体桌游，展示游戏版图、牌堆与棋子">
-<div><h2>四地寻宝，谁先集齐？</h2>
-<p>铺下地牌，用「巡游」赶路，再用「明察」取宝。嘉亲王金印、尚方宝剑、自来火铳、麻豆文旦柚，四种各得一件就赢了。只差最后一件时，可要留心对手手中的王牌！</p></div>
+<section class="treasures"><h2>四地藏四宝</h2><p>每种各拿一件，最先集齐四种圣物的人获胜。</p>
+<div class="items"><figure><div class="relic" style="--icon:url(../lite/07.webp);--pos:51% 20.87378640776699%;--size:206.38297872340425%;--shape:polygon(7.45% 51.06%,29.79% 42.55%,24.47% 39.36%,24.47% 31.91%,32.98% 25.53%,42.55% 23.40%,29.79% 19.15%,38.30% 12.77%,34.04% 7.45%,43.62% 9.57%,50.00% 4.26%,60.64% 7.45%,68.09% 13.83%,69.15% 22.34%,77.66% 25.53%,82.98% 35.11%,77.66% 44.68%,92.55% 51.06%,91.49% 77.66%,54.26% 94.68%,7.45% 78.72%)"></div><figcaption><strong>嘉亲王金印</strong><span>台南府城</span></figcaption></figure>
+<figure><div class="relic" style="--icon:url(../lite/08.webp);--pos:50% 19.375%;--size:138.57142857142858%;--shape:polygon(2.14% 92.86%,7.86% 81.43%,23.57% 65.00%,27.14% 57.14%,37.86% 52.86%,59.29% 32.86%,57.14% 28.57%,60.71% 25.71%,66.43% 27.86%,77.14% 20.00%,87.14% 12.14%,93.57% 7.86%,97.86% 12.14%,93.57% 17.86%,77.14% 31.43%,80.00% 37.86%,75.00% 41.43%,70.00% 37.86%,49.29% 55.71%,42.86% 67.14%,32.14% 68.57%,15.71% 85.71%)"></div><figcaption><strong>尚方宝剑</strong><span>诸罗大营</span></figcaption></figure>
+<figure><div class="relic" style="--icon:url(../lite/09.webp);--pos:48.148148148148145% 30%;--size:138.57142857142858%;--shape:polygon(2.14% 73.57%,6.43% 58.57%,19.29% 41.43%,19.29% 33.57%,17.86% 27.86%,22.14% 25.71%,29.29% 30.00%,33.57% 22.14%,36.43% 22.86%,35.71% 32.14%,82.86% 16.43%,87.14% 17.86%,92.14% 15.00%,97.86% 17.14%,97.86% 26.43%,92.86% 31.43%,85.00% 30.71%,93.57% 35.00%,91.43% 38.57%,81.43% 39.29%,64.29% 45.71%,41.43% 52.14%,38.57% 60.00%,34.29% 63.57%,27.14% 62.86%,23.57% 59.29%,21.43% 62.14%,19.29% 71.43%,20.00% 78.57%,14.29% 83.57%,6.43% 83.57%,2.86% 80.00%)"></div><figcaption><strong>自来火铳</strong><span>艋舺</span></figcaption></figure>
+<figure><div class="relic" style="--icon:url(../lite/10.webp);--pos:50% 24.719101123595507%;--size:159.01639344262296%;--shape:polygon(9.84% 61.48%,11.48% 49.18%,16.39% 37.70%,25.41% 25.41%,30.33% 13.11%,36.89% 5.74%,45.90% 3.28%,54.92% 4.10%,61.48% 8.20%,68.03% 17.21%,71.31% 23.77%,81.15% 36.89%,86.89% 50.00%,89.34% 63.11%,87.70% 72.13%,83.61% 81.15%,77.05% 86.89%,67.21% 91.80%,55.74% 95.08%,43.44% 95.08%,31.15% 92.62%,21.31% 87.70%,14.75% 80.33%,10.66% 72.13%)"></div><figcaption><strong>麻豆文旦柚</strong><span>麻豆古镇</span></figcaption></figure></div></section>
+</div>
+<section class="book" id="comic">
+<img src="comic.webp" width="896" height="1200" loading="lazy" alt="即将发售的《嘉庆君游台湾》漫画书立体封面">
+<div><p class="book-note">京彩台湾丛书　／　漫画新书</p>
+<h2>翻开《嘉庆君游台湾》</h2>
+<p class="pages">全书约 340 页　·　即将发售</p>
+<p>牌局结束，故事才刚开始。翻开同名漫画，跟着手执折扇的嘉庆君走进台湾街巷。戴着面具的神秘人是谁？手持竹杖的壮汉，又会是敌是友？</p>
+<p>《嘉庆君游台湾》是「京彩台湾丛书」即将推出的漫画作品。喜欢这群角色的朋友，敬请期待新书上市。</p></div>
 </section>
-<footer><strong>游戏即将发售，敬请期待。</strong><a class="play" href="../">进入试玩</a><a href="play.html">查看扫码海报 ↗</a></footer>
+<footer class="silk"><h2>来一局，试试你的身手</h2>
+<p>实体桌游即将发售，手机版现已开放试玩。</p>
+<a class="cta" href="../">现在玩一局</a><a class="share" href="play.html">查看扫码海报</a></footer>
 </main></body></html>
