@@ -15,6 +15,8 @@
 @keyframes drift{to{background-position:0 -133px,0 -119px}}
 @media(prefers-reduced-motion:reduce){#launch .stars{animation:none}}
 @media(max-height:460px){#launch .seal{display:none}#launch .sub{margin-bottom:12px}}
+#launch .promo-link{position:absolute;bottom:max(26px,env(safe-area-inset-bottom));padding:10px 12px;color:#f4c983;letter-spacing:.06em;text-decoration:underline;text-underline-offset:5px;font:600 15px system-ui}
+@media(max-height:570px){#launch .promo-link{position:relative;bottom:auto;margin-top:6px}#launch:not([hidden]){justify-content:safe center}}
 </style><body>
 <div id="launch">
  <div class="stars"></div><div class="seal" aria-hidden="true">御</div>
@@ -23,4 +25,5 @@
  <div class="info"><span id="load-status" aria-live="polite">正在准备巡游…</span><span id="percent">0%</span></div>
  <button id="enter" hidden>开始巡游</button>
  <div id="choices" hidden><button id="learn">新手教学</button><button id="four">四人新局</button></div>
+<a class="promo-link" href="promo/">实体桌游 · 即将发售　›</a>
 </div><main></main><dialog></dialog><script defer src="cards.js?v=33"></script><script defer src="engine.js?v=33"></script><script defer src="ai.js?v=33"></script><script defer src="audio.js?v=33"></script><script defer src="cinema.js?v=33"></script><script defer src="ui.js?v=33"></script><script defer src="lite.js?v=33"></script><script defer src="launch.js?v=33"></script></body></html>
